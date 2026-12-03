@@ -85,3 +85,59 @@ console.log(10 == 20 || 20 < 30);
 // "", null, undefined, 0, false
 console.log(!"");
 
+
+if (10 < 20) {
+    console.log("OK");
+}
+
+const age = 18;
+
+if (age > 18) {
+    console.log("Age is greater than or equal to 18");
+} else {
+    console.log("Age is 18");
+}
+
+// 3 values -> greater
+const v1 = 100000;
+const v2 = 2000;
+const v3 = 300;
+const v4 = 40
+
+if (v1 > v2 && v1 > v3 && v1 > v4) {
+    console.log("v1 is gt");
+} else if (v2 > v3 && v2 > v4) {
+    console.log("v2 is gt");
+} else if (v3 > v4) {
+    console.log("v3 is gt")
+} else {
+    console.log("v4 is gt");
+}
+
+// switch;
+
+switch (10) {
+    case 5:
+        console.log(5);
+        break;
+    case 10:
+        console.log(10);
+        break;
+    case 15:
+        console.log(15);
+        break;
+    default:
+        console.log("Invalid");
+}
+
+// even
+
+const num = 99;
+
+switch (num % 2) {
+    case 0:
+        console.log("Even number");
+        break;
+    case 1:
+        console.log("Odd Number");
+}
