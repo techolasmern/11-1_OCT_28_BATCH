@@ -64,4 +64,69 @@ for (let i = 1; i <= 20; i++) { // break;
     }
     console.log(i);
 }
-console.log("Loop completed")
+console.log("Loop completed");
+
+// 153 -> 1^3 + 5^3 + 3^3 = 153;
+// 121 -> 121
+// 2 factors
+// factorial -> 5! = 5 * 4 * 3 * 2 * 1 = 120
+// 10! = 10 * 9 * 8 * 7 * 6 * 5 * 4 * 3 * 2 * 1 = 3628800
+
+
+
+const num = 10;
+
+if (num % 5 == 0) {
+    console.log("num is divisible by 5");
+}
+
+let sum = 0;
+for (let i = 2; i <= 100; i = i + 2){
+    sum = sum + i; // 12
+}
+console.log(sum);
+
+// Count the number of digits in a given number.
+
+
+// while () {
+
+// }
+
+// 1234 -> 1234 % 10; 4 -> 1234 / 10 = parseInt(123.4) -> 123
+// 1234 ->
+// while(n > 0)
+// -> count++ // 4
+// parseInt(1 / 10) = parseInt(0.1) -> 0
+
+let n = 1234567890;
+let count = 0;
+
+while (n > 0) {
+    count++;
+    n = parseInt(n / 10);
+}
+console.log(count);
+
+// Check whether the given number is a prime number or not.
+
+const number = 10;
+7 / 1 - 2
+7 / 6
+
+8 / 8 - 1
+8 / 4 - 2
+2,3,4
+
+let isPrime = true;
+for (let i = 2; i <= number / 2; i++){
+    if (number % i == 0) {
+        isPrime = false;
+        break;
+    } 
+}
+if (isPrime) {
+    console.log("number is a prime number");
+} else {
+    console.log("number is not a prime number");
+}
