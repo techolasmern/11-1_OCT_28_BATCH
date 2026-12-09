@@ -62,7 +62,7 @@ console.log(array.length);
 
 //
 
-const string = "abcdefghijkaeiou";
+const string = "abcdefghijklmnopqrstuvwxyz";
 const v = "aeiou";
 
 let count = 0;
@@ -78,7 +78,7 @@ for (let i = 0; i < string.length; i++){ // 0, 1, 2, 3, 4
     }
 }
 
-console.log(count);
+console.log("Vowels Count: " + count);
 
 const s = "abcdef";
 let rev = "";
