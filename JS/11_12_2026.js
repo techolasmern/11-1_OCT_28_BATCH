@@ -85,7 +85,7 @@ console.log(remainingUser);
 
 const [first, ...restFruits] = fruits;
 
-console.log(restFruits)
+console.log(restFruits);
 
 const updated = { ...user, age: 30, course: "Python"};
 console.log(updated);
