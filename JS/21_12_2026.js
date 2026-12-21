@@ -110,3 +110,53 @@ doTask(function (error, result) {
 })
 
 console.log("Last ")
+
+// -----------------------------------------
+// Callback Hell
+
+const task1 = (callback) => {
+    setTimeout(() => {
+        console.log("Task 1 completed");
+        callback("Task 1 completed");
+    }, 1000);
+}
+
+const task2 = (callback) => {
+    setTimeout(() => {
+        console.log("Task 2 completed");
+        callback("Task 2 completed");
+    }, 2000);
+}
+
+const task3 = (callback) => {
+    setTimeout(() => {
+        console.log("Task 3 completed");
+        callback("Task 3 completed");
+    }, 3000);
+}
+
+const task4 = (callback) => {
+    setTimeout(() => {
+        console.log("Task 4 completed");
+        callback("Task 4 completed");
+    }, 2000);
+}
+
+const task5 = (callback) => {
+    setTimeout(() => {
+        console.log("Task 5 completed");
+        callback("Task 5 completed");
+    }, 1000);
+}
+
+task1(() => {
+    task2(() => {
+        task3(() => {
+            task4(() => {
+                task5(() => {
+                    console.log("All tasks are completed")
+                })
+            })
+        })
+    })
+});
