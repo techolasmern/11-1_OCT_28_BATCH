@@ -1,0 +1,70 @@
+setTimeout(function () {
+    console.log("After 5 seconds");
+}, 5000); // --ms
+
+console.log("1")
+console.log("2")
+
+for(let i=0;i<10;i++){
+    console.log("Loop is running")
+}
+
+console.log("3")
+console.log("4")
+
+// 1,2,3,4, loop is running 10 times
+
+function sum(a, b) {
+    return a + b;
+}
+
+function display() {
+    console.log("first")
+}
+
+console.log(sum(1, 2))
+display();
+
+
+// callback function
+
+// -> A function that is passed as an argument to another function.
+
+const displayValue = (callbackFunction) => {
+    callbackFunction();
+}
+
+const sampleFunc = function () {
+    console.log("Hello")
+}
+
+displayValue(sampleFunc);
+
+// ----------------------------------------
+const loopDisplay = (v) => {
+    console.log(v);
+}
+
+const loop = (callback) => {
+    for (let i = 0; i < 10; i++) {
+        callback(i);
+    }
+}
+
+loop(loopDisplay)
+
+// -----------------------------------------
+
+
+const arr = [100, 40, 29, 90, 60];
+
+const forEach = (arr, callback) => {
+    for (let i = 0; i < arr.length; i++) {
+        callback(arr[i]);
+    }
+}
+
+forEach(arr, function (item) {
+    console.log(item);
+});
+

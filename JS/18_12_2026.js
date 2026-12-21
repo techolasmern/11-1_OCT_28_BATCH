@@ -43,7 +43,6 @@ for (let i = startYear; i <= endYear; i++){
 document.body.appendChild(yearContainer);
 
 
-
 for (let i = 100; i < 120; i++){
     const button = document.createElement("button");
     button.innerHTML = i;
