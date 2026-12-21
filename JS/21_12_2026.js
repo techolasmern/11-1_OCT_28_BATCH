@@ -18,12 +18,12 @@ function sum(a, b) {
     return a + b;
 }
 
-function display() {
-    console.log("first")
-}
+// function display() {
+//     console.log("first")
+// }
 
 console.log(sum(1, 2))
-display();
+// display();
 
 
 // callback function
@@ -68,3 +68,21 @@ forEach(arr, function (item) {
     console.log(item);
 });
 
+// -----------------------------------------
+
+
+const area = (l, b, volumeCB, displayCB) => {
+    const area = l * b;
+    volumeCB(area, 30, displayCB);
+}
+
+const volume = (area, h, displayCB) => {
+    const v = area * h;
+    displayCB(v);
+}
+
+const display = (vol) => {
+    console.log(vol);
+}
+
+area(10, 5, volume, display);
