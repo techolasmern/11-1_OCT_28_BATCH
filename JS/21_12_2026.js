@@ -86,3 +86,27 @@ const display = (vol) => {
 }
 
 area(10, 5, volume, display);
+
+// Callback With error
+
+const doTask = (callback) => {
+    setTimeout(() => {
+        const error = false;
+        if (error) {
+            callback("Process has failed", null);
+        } else {
+            callback(null, "Task completed");
+        }
+    }, 5000);
+}
+
+
+doTask(function (error, result) {
+    if (error) {
+        console.log(error);
+    } else {
+        console.log(result);
+    }
+})
+
+console.log("Last ")
