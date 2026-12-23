@@ -59,3 +59,41 @@ for (let i = 0; i < arr.length; i++) {
 }
 console.log(sum);
 
+// questions
+
+const fruits = ["apple", "orange", "banana", "peach"];
+
+const res = fruits.map(fruit => fruit.toUpperCase());
+
+console.log(res);
+
+const res2 = fruits.filter(fruit => fruit.length > 5);
+
+console.log(res2)
+
+const users = [
+    { name: "Alice", age: 25, email: "alice@example.com", is_verified: true, city: "New York", salary: 50000 },
+    { name: "Bob", age: 30, email: "bob@example.com", is_verified: false, city: "Los Angeles", salary: 20000 },
+    { name: "Charlie", age: 28, email: "charlie@example.com", is_verified: true, city: "Chicago", salary: 75000 },
+    { name: "David", age: 32, email: "david@example.com", is_verified: false, city: "San Francisco", salary: 30000 },
+    { name: "Eve", age: 29, email: "eve@example.com", is_verified: true, city: "Dallas", salary: 90000 },
+    { name: "Frank", age: 35, email: "frank@example.com", is_verified: false, city: "Houston", salary: 160000 },
+    { name: "Grace", age: 27, email: "grace@example.com", is_verified: true, city: "San Jose", salary: 100000 },
+    { name: "Hannah", age: 31, email: "hannah@example.com", is_verified: false, city: "San Francisco", salary: 120000 },
+]
+
+const userResponse = users.map(user => {
+    if (user.salary > 100000) {
+        return { ...user, is_verified: true };
+    }
+    return user;
+})
+
+console.log(userResponse);
+
+const res3 = users.filter(user => user.salary > 100000).map(user => user.name.toUpperCase());
+console.log(res3)
+
+const avg = users.reduce((prev, user) => prev + user.salary, 0);
+
+console.log(avg / users.length);
