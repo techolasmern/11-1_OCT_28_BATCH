@@ -2,7 +2,7 @@
 
 // api = application programming interface
 
-// fontend -> html, css, js, tailwindcss, react
+// frontend -> html, css, js, tailwindcss, react
 // backend -> python, django, flask
 // database -> mysql, postgresql, mongodb
 
