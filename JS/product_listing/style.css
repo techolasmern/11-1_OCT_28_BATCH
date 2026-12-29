@@ -1,0 +1,76 @@
+*{
+    font-family: "Alan Sans", sans-serif;
+}
+
+#user-list > h1{
+    text-align: center;
+    text-decoration: underline;
+    text-transform: uppercase;
+}
+
+#user-list-container{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    grid-gap: 20px;
+}
+
+@media screen and (min-width: 900px) {
+    #user-list-container{
+        grid-template-columns: repeat(2, 1fr);      
+    }
+}
+
+@media screen and (min-width: 1300px) {
+    #user-list-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+img{
+    width: 100px;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 8px;
+    box-shadow: 2px 2px 7px #0000001a;
+    border-radius: 8px; 
+    cursor: pointer;
+    position: relative;
+
+    transition: 0.2s linear;
+}
+
+.card:hover{
+    scale: 0.96;
+}
+
+@media screen and (min-width: 436px) {
+    .card {
+        flex-direction: row;
+        align-items: center;
+    }
+}
+
+.info-container{
+    display: flex;
+    flex-direction: column;
+}
+
+.info-container > p{
+    line-height: 0;
+}
+
+.blood-group{
+    position: absolute;
+    top: 4px;
+    right: 4px;
+    font-size: 10px;
+    padding-block: 4px;
+    border-radius: 4px;
+    padding-inline: 15px;
+    background-color: rgb(233, 87, 87);
+    color: white;
+}
