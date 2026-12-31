@@ -4,8 +4,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    
+    <div class="btn-container">
+        <button id="btn_load_products">Load Products</button>
+        <button id="btn_get_products">Get Products From Local</button>
+        <button id="btn_clear_local">Clear Local stored products</button>
+    </div>
+
+    <p id="response_message"></p>
+    <script src="./api.js"></script>
+    <script src="./script.js"></script>
 </body>
 </html>
