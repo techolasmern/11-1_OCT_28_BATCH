@@ -16,3 +16,17 @@ const p2 = document.createElement("p");
 p2.innerHTML = p1;
 
 document.body.appendChild(p2);
+
+// object and array
+
+const arr = { arr: [1, 2, 3, 4] };
+
+localStorage.setItem("array", JSON.stringify(arr));
+
+const val = localStorage.getItem("array")
+
+console.log(JSON.parse(val));
+
+
+
+
